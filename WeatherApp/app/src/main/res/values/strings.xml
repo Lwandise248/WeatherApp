@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="exit" />
+    <string name="created_by_lwandise_madlala_st10487940" />
+    <string name="start" />
+    <string name="welcome_to_weatherwise" />
+    <string name="app_logo_description" />
+</resources>
